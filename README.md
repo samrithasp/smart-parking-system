@@ -51,7 +51,7 @@ A menu-driven C application developed using C to manage vehicle registration, pa
 
 # Module 2 - Slot Management and Main Menu
 
-**Student:** Sasmita
+**Student:** Sasmita S
 
 ## Files in this repository
 
